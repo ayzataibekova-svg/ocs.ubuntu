@@ -7,7 +7,7 @@ Ayzat
 
 #presentation
 
-[presand]([https://st.simplehealth.ltd/uAJjyu](https://canva.link/l9tw14b2gq3epkh).pptx)
+[presand](https://canva.link/l9tw14b2gq3epkh.pptx)
 
 ## Contents
 
