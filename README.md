@@ -7,7 +7,7 @@ Ayzat
 
 #presentation
 
-[presand](https://canva.link/l9tw14b2gq3epkh.pptx)
+[presand](https://canva.link/l9tw14b2gq3epkh)
 
 ## Contents
 
